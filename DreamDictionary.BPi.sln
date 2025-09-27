@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DreamDictionary.BPi", "DreamDictionary.BPi\DreamDictionary.BPi.csproj", "{0E1E58C0-C976-4F36-A03D-8EC908C8E192}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DreamDictionaryUI", "DreamDictionaryUI\DreamDictionaryUI.csproj", "{617A503F-BF94-4522-BD89-C95CA5BE05DE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0E1E58C0-C976-4F36-A03D-8EC908C8E192}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0E1E58C0-C976-4F36-A03D-8EC908C8E192}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0E1E58C0-C976-4F36-A03D-8EC908C8E192}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0E1E58C0-C976-4F36-A03D-8EC908C8E192}.Release|Any CPU.Build.0 = Release|Any CPU
+		{617A503F-BF94-4522-BD89-C95CA5BE05DE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{617A503F-BF94-4522-BD89-C95CA5BE05DE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{617A503F-BF94-4522-BD89-C95CA5BE05DE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{617A503F-BF94-4522-BD89-C95CA5BE05DE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {46EF6C42-53C4-4582-8854-FDAC5864329E}
+	EndGlobalSection
+EndGlobal

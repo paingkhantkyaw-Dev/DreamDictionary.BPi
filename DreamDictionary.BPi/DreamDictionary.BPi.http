@@ -1,0 +1,6 @@
+@DreamDictionary.BPi_HostAddress = http://localhost:5013
+
+GET {{DreamDictionary.BPi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
